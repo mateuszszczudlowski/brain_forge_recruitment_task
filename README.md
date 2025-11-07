@@ -1,6 +1,6 @@
 # Product Manager
 
-Aplikacja Flutter do zarządzania produktami. Funkcje AI zostały usunięte.
+Aplikacja Flutter do zarządzania produktami. Funkcje AI zostały usunięte. Integracja wyszukiwania GitHub została również usunięta, aby uprościć zakres projektu.
 
 ## Funkcjonalności
 
@@ -35,7 +35,7 @@ lib/
 ├── services/        # Serwisy (API)
 ├── screens/         # Ekrany aplikacji
 ├── widgets/         # Komponenty UI
-└── utils/           # Narzędzia pomocnicze
+└── helpers/         # Narzędzia pomocnicze
 ```
 
 ## Wymagania
@@ -49,7 +49,7 @@ lib/
 ### 1. Klonowanie repozytorium
 ```bash
 git clone <repository-url>
-cd ai_native
+cd brain_forge_recruitment_task
 ```
 
 ### 2. Instalacja zależności
@@ -71,6 +71,8 @@ Przykładowa zawartość:
 APP_NAME=Product Manager
 APP_VERSION=1.0.0
 ```
+
+Możesz wskazać inną ścieżkę pliku `.env` podczas uruchamiania (np. dla web) używając `--dart-define=ENV_FILE=ścieżka/do/pliku.env`.
 
 ### 4. Uruchomienie aplikacji
 ```bash
@@ -219,20 +221,19 @@ import 'package:ai_native/widgets/order/order_summary_bar.dart';
 
 ### Products (produkty)
 - Katalog: `lib/widgets/products/`
-- Kluczowe komponenty: `search_results_info.dart`, `product_search_field.dart`, `ai_unavailable_message.dart`, `no_results_message.dart`, `analysis_result_item.dart`, `analysis_results.dart`, `product_grid.dart`, `ai_analysis_section.dart`
+- Kluczowe komponenty: `product_search_field.dart`, `search_results_info.dart`, `product_grid.dart`
 - Barrel: `lib/widgets/products_widgets.dart`
 
 Przykład importu (zalecany – przez barrel):
 ```dart
 import 'package:ai_native/widgets/products_widgets.dart';
 
-// Dostępne klasy m.in.: ProductSearchField, SearchResultsInfo, ProductGrid,
-// AIAnalysisSection, NoResultsMessage, AnalysisResults, AnalysisResultItem
+// Dostępne klasy m.in.: ProductSearchField, SearchResultsInfo, ProductGrid
 ```
 
 Możesz ograniczyć eksportowane symbole:
 ```dart
-import 'package:ai_native/widgets/products_widgets.dart' show ProductGrid, AIAnalysisSection;
+import 'package:ai_native/widgets/products_widgets.dart' show ProductGrid, ProductSearchField;
 ```
 
 ### Wskazówki dotyczące importów
@@ -244,8 +245,5 @@ import 'package:ai_native/widgets/products_widgets.dart' show ProductGrid, AIAna
 - Lepsza czytelność i separacja odpowiedzialności.
 - Łatwiejsze testowanie i ponowne użycie komponentów.
 - Mniej konfliktów przy rozwoju wielu funkcji równolegle.
-### GitHub Search
-- Otwórz zakładkę „GitHub”
-- Wpisz nazwę repozytorium i naciśnij „Szukaj”
-- Przeglądaj listę wyników
+<!-- Sekcja GitHub została usunięta: repozytoria i serwis GitHub nie są już częścią aplikacji. -->
 - Kliknij element, aby zobaczyć szczegóły
