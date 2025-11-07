@@ -1,6 +1,6 @@
 # Product Manager
 
-Aplikacja Flutter do zarządzania produktami. Funkcje AI zostały usunięte. Integracja wyszukiwania GitHub została również usunięta, aby uprościć zakres projektu.
+Aplikacja Flutter do zarządzania produktami.
 
 ## Funkcjonalności
 
